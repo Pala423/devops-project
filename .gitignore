@@ -1,0 +1,21 @@
+# Build files
+build/
+target/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
